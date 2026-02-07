@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App</title>
+    <link rel="stylesheet" href="css/style.css">
+   
+</head>
+<body>
+    <div class="container">
+        <h1>To-Do List</h1>
+
+        <!-- Input Section -->
+        <div class="input-section">
+            <div class="input-wrapper">
+                <input type="text" id="todoInput" placeholder="Add a todo...">
+            </div>
+            <div class="input-wrapper">
+                <input type="date" id="dateInput">
+            </div>
+            <div class="input-wrapper">
+                <input type="time" id="timeInput">
+            </div>
+            <button class="btn-add" onclick="addTodo()">+</button>
+        </div>
+
+        <!-- Filter Section -->
+        <div class="filter-section">
+            <div class="filter-buttons">
+                <button class="btn-filter active" onclick="filterTodos('all')">Semua</button>
+                <button class="btn-filter" onclick="filterTodos('pending')">Belum Selesai</button>
+                <button class="btn-filter" onclick="filterTodos('completed')">Sudah Selesai</button>
+            </div>
+            <button class="btn-delete-all" onclick="deleteAll()">Hapus Semua</button>
+        </div>
+
+        <!-- Todo List -->
+        <div class="todo-list">
+            <div class="todo-header">
+                <div>Tugas</div>
+                <div>Tanggal</div>
+                <div>Waktu</div>
+                <div>Status</div>
+                <div>Tindakan</div>
+            </div>
+            <div id="todoContainer">
+                <div class="empty-state">
+                    <div class="empty-state-icon">📝</div>
+                    <div class="empty-state-text">Tugas tidak ditemukan</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="javascript/main.js"></script>
+</body>
+</html>
